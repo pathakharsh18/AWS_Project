@@ -1,4 +1,4 @@
-# JOVAC Summer Internship Project  
+# Summer Internship Project (Technical guftgu)
 ## AWS Cloud Computing
 
 ## Project Title
